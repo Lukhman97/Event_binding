@@ -1,33 +1,37 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { Counter } from "./Components/Counter"
+import { EventBinding1 } from "./Components/EventBinding1"
+import { EventBinding2 } from "./Components/EventBinding2"
+import { EventBinding3 } from "./Components/EventBinding3"
+import { EventBinding4 } from "./Components/EventBinding4"
 
 function App() {
-  const [count, setCount] = useState(0)
-
+ 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+    <h1
+  style={{
+    textAlign: "center",
+    backgroundColor: "#222",
+    color: "white",
+    padding: "12px 0",
+    margin: "0",
+    fontSize: "28px",
+    letterSpacing: "1px"
+  }}
+>
+  My Fav. Caption
+</h1>
+     <EventBinding1/>
+     <hr style={{ border: "10px solid red" }} />
+
+     <EventBinding2/>
+     <hr style={{ border: "10px solid red" }} />
+
+     <EventBinding3/>
+     <hr style={{ border: "10px solid red" }} />
+    <EventBinding4/>
+    <hr style={{ border: "10px solid red" }} />
+    <Counter/>
     </>
   )
 }
